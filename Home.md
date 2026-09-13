@@ -1,1 +1,2 @@
-Welcome to the studyfa wiki!
+# Заголовок 1
+Какой-то текст 
